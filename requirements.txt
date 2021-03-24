@@ -23,7 +23,7 @@ pyobjc-core==5.2
 pyobjc-framework-Cocoa==5.2
 pytz==2019.2
 requests==2.22.0
-rsa==4.0
+rsa==4.1
 six==1.12.0
 soupsieve==1.9.2
 SpeechRecognition==3.8.1
