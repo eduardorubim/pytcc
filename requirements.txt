@@ -27,5 +27,5 @@ rsa==4.0
 six==1.12.0
 soupsieve==1.9.2
 SpeechRecognition==3.8.1
-urllib3==1.25.3
+urllib3==1.26.5
 venvdotapp==19.7.1
