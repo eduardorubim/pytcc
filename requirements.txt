@@ -22,7 +22,7 @@ pygame==1.9.6
 pyobjc-core==5.2
 pyobjc-framework-Cocoa==5.2
 pytz==2019.2
-requests==2.22.0
+requests==2.31.0
 rsa==4.0
 six==1.12.0
 soupsieve==1.9.2
